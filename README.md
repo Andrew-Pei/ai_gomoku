@@ -1,4 +1,4 @@
-# 五子棋游戏与Minimax AI对手
+# AI五子棋
 
 这是一个基于HTML5 Canvas开发的五子棋游戏，实现了使用Minimax算法和Alpha-Beta剪枝的AI对手。
 
