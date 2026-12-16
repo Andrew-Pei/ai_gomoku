@@ -1,3 +1,5 @@
+> 📦 本仓库已统一收纳至总仓 [ai-courseware](https://github.com/Andrew-Pei/ai-courseware)，新地址：<https://andrew-pei.github.io/ai-courseware/ai_gomoku/>。此仓库仅作历史存档，后续更新请到总仓的 `ai_gomoku/` 目录。
+
 # AI五子棋
 
 这是一个基于HTML5 Canvas开发的五子棋游戏，实现了使用Minimax算法和Alpha-Beta剪枝的AI对手。
